@@ -12,6 +12,14 @@
         "url": "https://github.com/pedrobtz/data.sketches"
     },
     {
+        "package": "dazcache",
+        "url": "https://github.com/pedrobtz/dazcache"
+    },
+    {
+        "package": "dazdiff",
+        "url": "https://github.com/pedrobtz/dazdiff"
+    },
+    {
         "package": "decimal",
         "url": "https://github.com/pedrobtz/decimal"
     },
@@ -34,6 +42,10 @@
     {
         "package": "quak",
         "url": "https://github.com/pedrobtz/quak"
+    },
+    {
+        "package": "zuarrow",
+        "url": "https://github.com/pedrobtz/zuarrow"
     },
     {
         "package": "zubin",
@@ -68,6 +80,10 @@
         "url": "https://github.com/pedrobtz/zuhtml"
     },
     {
+        "package": "zuhttp",
+        "url": "https://github.com/pedrobtz/zuhttp"
+    },
+    {
         "package": "zuid",
         "url": "https://github.com/pedrobtz/zuid"
     },
@@ -84,12 +100,32 @@
         "url": "https://github.com/pedrobtz/zumime"
     },
     {
+        "package": "zumir",
+        "url": "https://github.com/pedrobtz/zumir"
+    },
+    {
         "package": "zuproto",
         "url": "https://github.com/pedrobtz/zuproto"
     },
     {
+        "package": "zurand",
+        "url": "https://github.com/pedrobtz/zurand"
+    },
+    {
+        "package": "zuregex",
+        "url": "https://github.com/pedrobtz/zuregex"
+    },
+    {
+        "package": "zusbml",
+        "url": "https://github.com/pedrobtz/zusbml"
+    },
+    {
         "package": "zutoml",
         "url": "https://github.com/pedrobtz/zutoml"
+    },
+    {
+        "package": "zuutf",
+        "url": "https://github.com/pedrobtz/zuutf"
     },
     {
         "package": "zuxlsx",
