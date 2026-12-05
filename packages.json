@@ -1,47 +1,58 @@
 [
     {
         "package": "agecrypt",
-        "url": "https://github.com/pedrobtz/agecrypt"
+        "url": "https://github.com/pedrobtz/agecrypt",
+        "branch": "*release"
     },
     {
         "package": "azr",
-        "url": "https://github.com/pedrobtz/azr"
+        "url": "https://github.com/pedrobtz/azr",
+        "branch": "*release"
     },
     {
         "package": "data.sketches",
-        "url": "https://github.com/pedrobtz/data.sketches"
+        "url": "https://github.com/pedrobtz/data.sketches",
+        "branch": "*release"
     },
     {
         "package": "dazcache",
-        "url": "https://github.com/pedrobtz/dazcache"
+        "url": "https://github.com/pedrobtz/dazcache",
+        "branch": "*release"
     },
     {
         "package": "dazdiff",
-        "url": "https://github.com/pedrobtz/dazdiff"
+        "url": "https://github.com/pedrobtz/dazdiff",
+        "branch": "*release"
     },
     {
         "package": "decimal",
-        "url": "https://github.com/pedrobtz/decimal"
+        "url": "https://github.com/pedrobtz/decimal",
+        "branch": "*release"
     },
     {
         "package": "imf.data",
-        "url": "https://github.com/pedrobtz/imf.data"
+        "url": "https://github.com/pedrobtz/imf.data",
+        "branch": "*release"
     },
     {
         "package": "mdbx",
-        "url": "https://github.com/pedrobtz/mdbx"
+        "url": "https://github.com/pedrobtz/mdbx",
+        "branch": "*release"
     },
     {
         "package": "openlineage",
-        "url": "https://github.com/pedrobtz/openlineage"
+        "url": "https://github.com/pedrobtz/openlineage",
+        "branch": "*release"
     },
     {
         "package": "qio",
-        "url": "https://github.com/pedrobtz/qio"
+        "url": "https://github.com/pedrobtz/qio",
+        "branch": "*release"
     },
     {
         "package": "quak",
-        "url": "https://github.com/pedrobtz/quak"
+        "url": "https://github.com/pedrobtz/quak",
+        "branch": "*release"
     },
     {
         "package": "zuarchive",
@@ -49,31 +60,38 @@
     },
     {
         "package": "zuarrow",
-        "url": "https://github.com/pedrobtz/zuarrow"
+        "url": "https://github.com/pedrobtz/zuarrow",
+        "branch": "*release"
     },
     {
         "package": "zubin",
-        "url": "https://github.com/pedrobtz/zubin"
+        "url": "https://github.com/pedrobtz/zubin",
+        "branch": "*release"
     },
     {
         "package": "zucbor",
-        "url": "https://github.com/pedrobtz/zucbor"
+        "url": "https://github.com/pedrobtz/zucbor",
+        "branch": "*release"
     },
     {
         "package": "zucrypt",
-        "url": "https://github.com/pedrobtz/zucrypt"
+        "url": "https://github.com/pedrobtz/zucrypt",
+        "branch": "*release"
     },
     {
         "package": "zucsv",
-        "url": "https://github.com/pedrobtz/zucsv"
+        "url": "https://github.com/pedrobtz/zucsv",
+        "branch": "*release"
     },
     {
         "package": "zuexact",
-        "url": "https://github.com/pedrobtz/zuexact"
+        "url": "https://github.com/pedrobtz/zuexact",
+        "branch": "*release"
     },
     {
         "package": "zufast",
-        "url": "https://github.com/pedrobtz/zufast"
+        "url": "https://github.com/pedrobtz/zufast",
+        "branch": "*release"
     },
     {
         "package": "zuffi",
@@ -81,59 +99,73 @@
     },
     {
         "package": "zufft",
-        "url": "https://github.com/pedrobtz/zufft"
+        "url": "https://github.com/pedrobtz/zufft",
+        "branch": "*release"
     },
     {
         "package": "zuhtml",
-        "url": "https://github.com/pedrobtz/zuhtml"
+        "url": "https://github.com/pedrobtz/zuhtml",
+        "branch": "*release"
     },
     {
         "package": "zuhttp",
-        "url": "https://github.com/pedrobtz/zuhttp"
+        "url": "https://github.com/pedrobtz/zuhttp",
+        "branch": "*release"
     },
     {
         "package": "zuid",
-        "url": "https://github.com/pedrobtz/zuid"
+        "url": "https://github.com/pedrobtz/zuid",
+        "branch": "*release"
     },
     {
         "package": "zujson",
-        "url": "https://github.com/pedrobtz/zujson"
+        "url": "https://github.com/pedrobtz/zujson",
+        "branch": "*release"
     },
     {
         "package": "zukomp",
-        "url": "https://github.com/pedrobtz/zukomp"
+        "url": "https://github.com/pedrobtz/zukomp",
+        "branch": "*release"
     },
     {
         "package": "zumime",
-        "url": "https://github.com/pedrobtz/zumime"
+        "url": "https://github.com/pedrobtz/zumime",
+        "branch": "*release"
     },
     {
         "package": "zumir",
-        "url": "https://github.com/pedrobtz/zumir"
+        "url": "https://github.com/pedrobtz/zumir",
+        "branch": "*release"
     },
     {
         "package": "zuproto",
-        "url": "https://github.com/pedrobtz/zuproto"
+        "url": "https://github.com/pedrobtz/zuproto",
+        "branch": "*release"
     },
     {
         "package": "zurand",
-        "url": "https://github.com/pedrobtz/zurand"
+        "url": "https://github.com/pedrobtz/zurand",
+        "branch": "*release"
     },
     {
         "package": "zuregex",
-        "url": "https://github.com/pedrobtz/zuregex"
+        "url": "https://github.com/pedrobtz/zuregex",
+        "branch": "*release"
     },
     {
         "package": "zusbml",
-        "url": "https://github.com/pedrobtz/zusbml"
+        "url": "https://github.com/pedrobtz/zusbml",
+        "branch": "*release"
     },
     {
         "package": "zutoml",
-        "url": "https://github.com/pedrobtz/zutoml"
+        "url": "https://github.com/pedrobtz/zutoml",
+        "branch": "*release"
     },
     {
         "package": "zuutf",
-        "url": "https://github.com/pedrobtz/zuutf"
+        "url": "https://github.com/pedrobtz/zuutf",
+        "branch": "*release"
     },
     {
         "package": "zuxlsx",
@@ -141,10 +173,12 @@
     },
     {
         "package": "zuxml",
-        "url": "https://github.com/pedrobtz/zuxml"
+        "url": "https://github.com/pedrobtz/zuxml",
+        "branch": "*release"
     },
     {
         "package": "zuyaml",
-        "url": "https://github.com/pedrobtz/zuyaml"
+        "url": "https://github.com/pedrobtz/zuyaml",
+        "branch": "*release"
     }
 ]
