@@ -76,6 +76,10 @@
         "url": "https://github.com/pedrobtz/zufast"
     },
     {
+        "package": "zuffi",
+        "url": "https://github.com/pedrobtz/zuffi"
+    },
+    {
         "package": "zufft",
         "url": "https://github.com/pedrobtz/zufft"
     },
