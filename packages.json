@@ -133,6 +133,10 @@
         "branch": "*release"
     },
     {
+        "package": "zulm",
+        "url": "https://github.com/pedrobtz/zulm"
+    },
+    {
         "package": "zumime",
         "url": "https://github.com/pedrobtz/zumime",
         "branch": "*release"
