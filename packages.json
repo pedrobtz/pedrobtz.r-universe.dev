@@ -44,6 +44,10 @@
         "url": "https://github.com/pedrobtz/quak"
     },
     {
+        "package": "zuarchive",
+        "url": "https://github.com/pedrobtz/zuarchive"
+    },
+    {
         "package": "zuarrow",
         "url": "https://github.com/pedrobtz/zuarrow"
     },
