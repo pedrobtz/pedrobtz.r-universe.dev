@@ -103,6 +103,11 @@
         "branch": "*release"
     },
     {
+        "package": "zugrpc",
+        "url": "https://github.com/pedrobtz/zugrpc",
+        "branch": "*release"
+    },
+    {
         "package": "zuhtml",
         "url": "https://github.com/pedrobtz/zuhtml",
         "branch": "*release"
