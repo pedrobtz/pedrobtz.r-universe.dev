@@ -147,6 +147,11 @@
         "branch": "*release"
     },
     {
+        "package": "zupmxio",
+        "url": "https://github.com/pedrobtz/zupmxio",
+        "branch": "*release"
+    },
+    {
         "package": "zuproto",
         "url": "https://github.com/pedrobtz/zuproto",
         "branch": "*release"
