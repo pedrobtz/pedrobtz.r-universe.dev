@@ -147,9 +147,29 @@
         "branch": "*release"
     },
     {
+        "package": "zunpy",
+        "url": "https://github.com/pedrobtz/zunpy",
+        "branch": "main"
+    },
+    {
+        "package": "zupdf",
+        "url": "https://github.com/pedrobtz/zupdf",
+        "branch": "main"
+    },
+    {
+        "package": "zupix",
+        "url": "https://github.com/pedrobtz/zupix",
+        "branch": "main"
+    },
+    {
         "package": "zupmxio",
         "url": "https://github.com/pedrobtz/zupmxio",
         "branch": "main"
+    },
+    {
+        "package": "zuprima",
+        "url": "https://github.com/pedrobtz/zuprima",
+        "branch": "*release"
     },
     {
         "package": "zuproto",
@@ -162,13 +182,33 @@
         "branch": "*release"
     },
     {
+        "package": "zurds",
+        "url": "https://github.com/pedrobtz/zurds",
+        "branch": "main"
+    },
+    {
         "package": "zuregex",
         "url": "https://github.com/pedrobtz/zuregex",
         "branch": "*release"
     },
     {
+        "package": "zurngtest",
+        "url": "https://github.com/pedrobtz/zurngtest",
+        "branch": "main"
+    },
+    {
         "package": "zusbml",
         "url": "https://github.com/pedrobtz/zusbml",
+        "branch": "*release"
+    },
+    {
+        "package": "zuspecial",
+        "url": "https://github.com/pedrobtz/zuspecial",
+        "branch": "main"
+    },
+    {
+        "package": "zutempo",
+        "url": "https://github.com/pedrobtz/zutempo",
         "branch": "*release"
     },
     {
