@@ -212,6 +212,11 @@
         "branch": "*release"
     },
     {
+        "package": "zusmt",
+        "url": "https://github.com/pedrobtz/zusmt",
+        "branch": "main"
+    },
+    {
         "package": "zuspecial",
         "url": "https://github.com/pedrobtz/zuspecial",
         "branch": "main"
