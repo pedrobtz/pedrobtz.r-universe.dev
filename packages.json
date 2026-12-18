@@ -55,6 +55,11 @@
         "branch": "*release"
     },
     {
+        "package": "zuactglm",
+        "url": "https://github.com/pedrobtz/zuactglm",
+        "branch": "main"
+    },
+    {
         "package": "zuarchive",
         "url": "https://github.com/pedrobtz/zuarchive"
     },
