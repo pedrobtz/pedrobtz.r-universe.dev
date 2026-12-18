@@ -89,6 +89,11 @@
         "branch": "*release"
     },
     {
+        "package": "zudedup",
+        "url": "https://github.com/pedrobtz/zudedup",
+        "branch": "main"
+    },
+    {
         "package": "zuexact",
         "url": "https://github.com/pedrobtz/zuexact",
         "branch": "*release"
