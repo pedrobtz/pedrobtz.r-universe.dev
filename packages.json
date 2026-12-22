@@ -149,7 +149,8 @@
     },
     {
         "package": "zulm",
-        "url": "https://github.com/pedrobtz/zulm"
+        "url": "https://github.com/pedrobtz/zulm",
+        "branch": "main"
     },
     {
         "package": "zumime",
