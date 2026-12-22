@@ -61,7 +61,8 @@
     },
     {
         "package": "zuarchive",
-        "url": "https://github.com/pedrobtz/zuarchive"
+        "url": "https://github.com/pedrobtz/zuarchive",
+        "branch": "main"
     },
     {
         "package": "zuarrow",
@@ -105,7 +106,8 @@
     },
     {
         "package": "zuffi",
-        "url": "https://github.com/pedrobtz/zuffi"
+        "url": "https://github.com/pedrobtz/zuffi",
+        "branch": "main"
     },
     {
         "package": "zufft",
@@ -149,7 +151,8 @@
     },
     {
         "package": "zulm",
-        "url": "https://github.com/pedrobtz/zulm"
+        "url": "https://github.com/pedrobtz/zulm",
+        "branch": "main"
     },
     {
         "package": "zumime",
@@ -248,7 +251,8 @@
     },
     {
         "package": "zuxlsx",
-        "url": "https://github.com/pedrobtz/zuxlsx"
+        "url": "https://github.com/pedrobtz/zuxlsx",
+        "branch": "main"
     },
     {
         "package": "zuxml",
