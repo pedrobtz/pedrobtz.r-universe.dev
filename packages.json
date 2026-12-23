@@ -245,6 +245,11 @@
         "branch": "main"
     },
     {
+        "package": "zutable",
+        "url": "https://github.com/pedrobtz/zutable",
+        "branch": "main"
+    },
+    {
         "package": "zutempo",
         "url": "https://github.com/pedrobtz/zutempo",
         "branch": "*release"
