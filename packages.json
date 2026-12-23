@@ -135,6 +135,11 @@
         "branch": "*release"
     },
     {
+        "package": "zuint",
+        "url": "https://github.com/pedrobtz/zuint",
+        "branch": "main"
+    },
+    {
         "package": "zujose",
         "url": "https://github.com/pedrobtz/zujose",
         "branch": "main"
