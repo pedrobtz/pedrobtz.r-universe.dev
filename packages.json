@@ -47,7 +47,7 @@
     {
         "package": "qio",
         "url": "https://github.com/pedrobtz/qio",
-        "branch": "*release"
+        "branch": "main"
     },
     {
         "package": "quak",
@@ -158,6 +158,11 @@
         "package": "zukomp",
         "url": "https://github.com/pedrobtz/zukomp",
         "branch": "*release"
+    },
+    {
+        "package": "zulake",
+        "url": "https://github.com/pedrobtz/zulake",
+        "branch": "main"
     },
     {
         "package": "zulm",
