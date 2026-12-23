@@ -260,6 +260,11 @@
         "branch": "main"
     },
     {
+        "package": "zuspark",
+        "url": "https://github.com/pedrobtz/zuspark",
+        "branch": "main"
+    },
+    {
         "package": "zuspecial",
         "url": "https://github.com/pedrobtz/zuspecial",
         "branch": "main"
