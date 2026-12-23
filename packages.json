@@ -245,6 +245,11 @@
         "branch": "main"
     },
     {
+        "package": "zusvg",
+        "url": "https://github.com/pedrobtz/zusvg",
+        "branch": "main"
+    },
+    {
         "package": "zutable",
         "url": "https://github.com/pedrobtz/zutable",
         "branch": "main"
