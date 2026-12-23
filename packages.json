@@ -225,6 +225,11 @@
         "branch": "main"
     },
     {
+        "package": "zuroar",
+        "url": "https://github.com/pedrobtz/zuroar",
+        "branch": "main"
+    },
+    {
         "package": "zusat",
         "url": "https://github.com/pedrobtz/zusat",
         "branch": "main"
