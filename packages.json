@@ -105,6 +105,11 @@
         "branch": "*release"
     },
     {
+        "package": "zufax",
+        "url": "https://github.com/pedrobtz/zufax",
+        "branch": "main"
+    },
+    {
         "package": "zuffi",
         "url": "https://github.com/pedrobtz/zuffi",
         "branch": "main"
