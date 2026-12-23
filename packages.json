@@ -120,6 +120,11 @@
         "branch": "*release"
     },
     {
+        "package": "zugeo",
+        "url": "https://github.com/pedrobtz/zugeo",
+        "branch": "main"
+    },
+    {
         "package": "zugrpc",
         "url": "https://github.com/pedrobtz/zugrpc",
         "branch": "*release"
