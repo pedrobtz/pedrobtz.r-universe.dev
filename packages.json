@@ -205,6 +205,11 @@
         "branch": "main"
     },
     {
+        "package": "zupmxode",
+        "url": "https://github.com/pedrobtz/zupmxode",
+        "branch": "main"
+    },
+    {
         "package": "zuprima",
         "url": "https://github.com/pedrobtz/zuprima",
         "branch": "*release"
