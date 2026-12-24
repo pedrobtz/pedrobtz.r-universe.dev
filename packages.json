@@ -162,7 +162,7 @@
     {
         "package": "zukomp",
         "url": "https://github.com/pedrobtz/zukomp",
-        "branch": "*release"
+        "branch": "main"
     },
     {
         "package": "zulake",
