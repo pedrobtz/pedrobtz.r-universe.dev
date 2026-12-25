@@ -120,6 +120,11 @@
         "branch": "*release"
     },
     {
+        "package": "zufuzz",
+        "url": "https://github.com/pedrobtz/zufuzz",
+        "branch": "main"
+    },
+    {
         "package": "zugeo",
         "url": "https://github.com/pedrobtz/zugeo",
         "branch": "main"
