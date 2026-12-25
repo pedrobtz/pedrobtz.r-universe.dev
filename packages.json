@@ -295,6 +295,11 @@
         "branch": "*release"
     },
     {
+        "package": "zutsfm",
+        "url": "https://github.com/pedrobtz/zutsfm",
+        "branch": "main"
+    },
+    {
         "package": "zuutf",
         "url": "https://github.com/pedrobtz/zuutf",
         "branch": "*release"
