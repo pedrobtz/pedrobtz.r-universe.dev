@@ -55,6 +55,11 @@
         "branch": "*release"
     },
     {
+        "package": "vectorscan",
+        "url": "https://github.com/pedrobtz/vectorscan",
+        "branch": "main"
+    },
+    {
         "package": "zuactglm",
         "url": "https://github.com/pedrobtz/zuactglm",
         "branch": "main"
