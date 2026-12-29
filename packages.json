@@ -240,6 +240,11 @@
         "branch": "*release"
     },
     {
+        "package": "zuqp",
+        "url": "https://github.com/pedrobtz/zuqp",
+        "branch": "main"
+    },
+    {
         "package": "zurand",
         "url": "https://github.com/pedrobtz/zurand",
         "branch": "*release"
