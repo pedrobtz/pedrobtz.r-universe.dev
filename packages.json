@@ -260,11 +260,6 @@
         "branch": "main"
     },
     {
-        "package": "zusat",
-        "url": "https://github.com/pedrobtz/zusat",
-        "branch": "main"
-    },
-    {
         "package": "zusbml",
         "url": "https://github.com/pedrobtz/zusbml",
         "branch": "*release"
