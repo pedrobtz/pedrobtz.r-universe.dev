@@ -225,11 +225,6 @@
         "branch": "*release"
     },
     {
-        "package": "zuproof",
-        "url": "https://github.com/pedrobtz/zuproof",
-        "branch": "main"
-    },
-    {
         "package": "zuproto",
         "url": "https://github.com/pedrobtz/zuproto",
         "branch": "*release"
