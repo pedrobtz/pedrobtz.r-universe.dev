@@ -190,11 +190,6 @@
         "branch": "*release"
     },
     {
-        "package": "zumsgpack",
-        "url": "https://github.com/pedrobtz/zumsgpack",
-        "branch": "main"
-    },
-    {
         "package": "zunpy",
         "url": "https://github.com/pedrobtz/zunpy",
         "branch": "main"
