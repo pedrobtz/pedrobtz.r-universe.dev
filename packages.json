@@ -240,6 +240,11 @@
         "branch": "*release"
     },
     {
+        "package": "zuray",
+        "url": "https://github.com/pedrobtz/zuray",
+        "branch": "main"
+    },
+    {
         "package": "zurds",
         "url": "https://github.com/pedrobtz/zurds",
         "branch": "main"
